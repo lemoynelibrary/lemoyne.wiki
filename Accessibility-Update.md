@@ -1,0 +1,1 @@
+- [ ] [#47 - Accessibility warning on the "Back to top" button in LibGuides](See: https://github.com/tomkeays/lemoyne/issues/47)
